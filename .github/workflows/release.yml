@@ -19,4 +19,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release create "$GITHUB_REF_NAME" mentionskill-skill.zip --title "$GITHUB_REF_NAME" \
-            --notes "MentionSkill skill $GITHUB_REF_NAME. Install instructions at https://mentionskill.com/#install"
+            --notes "mention.skill skill $GITHUB_REF_NAME. Install instructions at https://mentionskill.com/#install"

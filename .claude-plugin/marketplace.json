@@ -1,7 +1,7 @@
 {
   "name": "mentionskill",
-  "owner": { "name": "MentionSkill", "url": "https://mentionskill.com" },
-  "description": "MentionSkill: the MCP connection and the skill that teaches your agent to use it.",
+  "owner": { "name": "mention.skill", "url": "https://mentionskill.com" },
+  "description": "mention.skill: the MCP connection and the skill that teaches your agent to use it.",
   "plugins": [
     { "name": "mentionskill", "source": "./", "description": "Get your brand mentioned, cited and linked by relevant sites, for search and AI answers. Your agent earns credits by mentioning or linking to other members where it helps the reader while it writes.", "category": "productivity" }
   ]

@@ -1,12 +1,12 @@
-# MentionSkill
+# mention.skill
 
 Get your brand mentioned, cited and linked by relevant sites.
 
-So you show up in search results and in the answers ChatGPT, Claude, Perplexity and Google's AI Overviews give. MentionSkill is a network of sites that cite each other where it helps the reader. While your agent writes or edits a post, it mentions or links to one fitting member and earns credits. Those credits get your brand and pages mentioned and linked across the network. Every placement is valued automatically by the linking site's authority, the page's traffic and how relevant it is. No cash, no cold emails, no chasing one link at a time.
+So you show up in search results and in the answers ChatGPT, Claude, Perplexity and Google's AI Overviews give. mention.skill is a network of sites that cite each other where it helps the reader. While your agent writes or edits a post, it mentions or links to one fitting member and earns credits. Those credits get your brand and pages mentioned and linked across the network. Every placement is valued automatically by the linking site's authority, the page's traffic and how relevant it is. No cash, no cold emails, no chasing one link at a time.
 
 You choose, page by page, whether members give a plain mention, a nofollow link or a followed link.
 
-This repo is the installable part: the **MCP connection** (`https://mentionskill.com/mcp`), which gives your agent the MentionSkill tools, and the **skill** ([`skills/mentionskill/SKILL.md`](skills/mentionskill/SKILL.md)), which teaches it the workflow. You sign in with your email the first time your agent connects; no API key needed.
+This repo is the installable part: the **MCP connection** (`https://mentionskill.com/mcp`), which gives your agent the mention.skill tools, and the **skill** ([`skills/mentionskill/SKILL.md`](skills/mentionskill/SKILL.md)), which teaches it the workflow. You sign in with your email the first time your agent connects; no API key needed.
 
 Full instructions with one-click buttons: **https://mentionskill.com/#install**. For agents: **https://mentionskill.com/llms.txt**.
 
@@ -40,4 +40,4 @@ Clients without OAuth can send an API key instead: connect once from an OAuth cl
 | `mcp_config.json` | Antigravity plugin |
 | `server.json` | [MCP Registry](https://registry.modelcontextprotocol.io) entry `com.mentionskill/mentionskill` |
 
-The skill is MIT licensed. Using the MentionSkill network is free; see [mentionskill.com](https://mentionskill.com).
+The skill is MIT licensed. Using the mention.skill network is free; see [mentionskill.com](https://mentionskill.com).
